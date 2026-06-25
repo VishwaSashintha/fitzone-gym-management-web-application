@@ -1,0 +1,114 @@
+
+body {
+    font-family: 'Candara', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+
+.sidebar {
+    margin: 0;
+    padding: 0;
+    width: 220px;
+    background: linear-gradient(180deg, rgba(234, 106, 71, 1) 0%, rgba(50, 129, 153, 1) 50%, rgba(51, 12, 156, 0.98) 100%);
+    position: fixed;
+    height: 100%;
+    overflow: auto;
+    color: white;
+}
+
+.sidebar h2.logo {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 28px;
+    margin: 0;
+    background-color: #000000;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 16px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+
+.sidebar a.active {
+    background-color: #0091D5;
+}
+
+.sidebar a:hover:not(.active) {
+    background-color: #444;
+}
+
+
+.content {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+
+.staff-dashboard {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.staff-dashboard h2 {
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #222;
+    color: #fff;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+
+@media screen and (max-width: 700px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .sidebar a {
+        float: left;
+    }
+
+    .sidebar h2.logo {
+        display: none;
+    }
+
+    .content {
+        margin-left: 0;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .sidebar a {
+        text-align: center;
+        float: none;
+    }
+}

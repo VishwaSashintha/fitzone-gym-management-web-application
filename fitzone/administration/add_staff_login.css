@@ -1,0 +1,138 @@
+
+body {
+    font-family: 'Candara', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+
+.sidebar {
+    margin: 0;
+    padding: 0;
+    width: 220px;
+    background: linear-gradient(180deg, rgba(234, 106, 71, 1) 0%, rgba(50, 129, 153, 1) 50%, rgba(51, 12, 156, 0.98) 100%);
+    position: fixed;
+    height: 100%;
+    overflow: auto;
+    color: white;
+    left: 0;
+    top: 0;
+}
+
+.sidebar h2.logo {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 28px;
+    margin: 0;
+    background-color: #000000;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 16px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+
+.sidebar a.active {
+    background-color: #0091D5;
+}
+
+.sidebar a:hover:not(.active) {
+    background-color: #444;
+}
+
+
+.content {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+.admin-dashboard {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.admin-dashboard h1 {
+    font-size: 36px;
+    color: #EA6A47;
+    margin-bottom: 30px;
+}
+
+
+.form-container {
+    background-color: white;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border: 2px solid #EA6A47;
+}
+
+form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+form input[type="text"],
+form input[type="password"],
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: 'Candara', sans-serif;
+    font-size: 16px;
+}
+
+form input[type="submit"] {
+    background-color: #EA6A47;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+form input[type="submit"]:hover {
+    background-color: #c4502e;
+}
+
+
+@media screen and (max-width: 700px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .sidebar a {
+        float: left;
+    }
+
+    .sidebar h2.logo {
+        display: none;
+    }
+
+    .content {
+        margin-left: 0;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .sidebar a {
+        text-align: center;
+        float: none;
+    }
+}

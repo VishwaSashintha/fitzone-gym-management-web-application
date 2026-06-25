@@ -1,0 +1,124 @@
+
+body {
+    font-family: 'Candara', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.sidebar {
+    margin: 0;
+    padding: 0;
+    width: 220px;
+    background: linear-gradient(180deg, #EA6A47 0%, #328199 50%, rgba(51, 12, 156, 0.98) 100%);
+    position: fixed;
+    height: 100%;
+    overflow: auto;
+    color: white;
+}
+
+.sidebar h2.logo {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 28px;
+    margin: 0;
+    background-color: black;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 16px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.sidebar a.active {
+    background-color: #0091D5;
+}
+
+.sidebar a:hover:not(.active) {
+    background-color: #444;
+}
+
+.content {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+h1 {
+    color: #EA6A47;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.class-form {
+    margin-bottom: 30px;
+}
+
+.class-form input[type="text"],
+.class-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+}
+
+.class-form button {
+    background-color: #a44930;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.class-form button:hover {
+    background-color: #EA6A47;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+table th {
+    background-color: #EA6A47;
+    color: white;
+}
+
+table td form {
+    display: flex;
+    flex-direction: column;
+}
+
+table td textarea,
+table td input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+table td button {
+    background-color: #EA6A47;
+    color: white;
+    border: none;
+    padding: 6px;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+table td a {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+}

@@ -1,0 +1,195 @@
+
+body {
+    font-family: 'Candara', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+
+.sidebar {
+    margin: 0;
+    padding: 0;
+    width: 220px;
+    background: linear-gradient(180deg, rgba(234, 106, 71, 1) 0%, rgba(50, 129, 153, 1) 50%, rgba(51, 12, 156, 0.98) 100%);
+    position: fixed;
+    height: 100%;
+    overflow: auto;
+    color: white;
+}
+
+.sidebar h2.logo {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 28px;
+    margin: 0;
+    background-color: #000000;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 16px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+
+.sidebar a.active {
+    background-color: #0091D5;
+}
+
+.sidebar a:hover:not(.active) {
+    background-color: #444;
+}
+
+
+.content {
+    margin-left: 220px;
+    padding: 30px;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.admin-dashboard h1 {
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+
+form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+form button {
+    background-color: #EA6A47;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+form button:hover {
+    background-color: #0091D5;
+}
+
+
+table {
+    width: 100%;
+    max-width: 900px;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+table th, table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #EA6A47;
+    color: white;
+    font-weight: bold;
+}
+
+table tr:hover {
+    background-color: #ababab;
+}
+
+
+table a {
+    color: #EA6A47;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background 0.3s, color 0.3s;
+    margin-right: 10px;
+}
+
+table .btn-edit {
+    background-color: #c94e2f;
+}
+
+table .btn-edit:hover {
+    background-color: #c94e2f;
+}
+
+table .btn-delete {
+    background-color: #EA6A47;
+}
+
+table .btn-delete:hover {
+    background-color: #c94e2f;
+}
+
+
+@media screen and (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .sidebar h2.logo {
+        display: none;
+    }
+
+    .sidebar a {
+        float: left;
+        width: 50%;
+        text-align: center;
+    }
+
+    .content {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .sidebar a {
+        float: none;
+        width: 100%;
+    }
+
+    form button {
+        width: 100%;
+    }
+}
